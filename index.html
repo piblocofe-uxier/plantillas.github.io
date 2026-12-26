@@ -17,17 +17,52 @@ footer{text-align:center;padding:24px;color:#666}
 </head>
 <body>
 <header><h1>Plantillas para organizarte</h1><p>Imprímelas o úsalas en tu móvil. Pago único.</p></header>
-<main>
-<div class="card"><h2>Presupuesto mensual</h2><p>Controla ingresos, gastos y ahorro.</p><a class="btn" href="TU-ENLACE">Comprar por 3 €</a></div>
-<div class="card"><h2>Planificador de estudio</h2><p>Asignaturas, exámenes y repasos por semanas.</p><a class="btn" href="TU-ENLACE">Comprar por 3 €</a></div>
-<div class="card"><h2>Registro de hábitos</h2><p>Marca tus hábitos durante 30 días.</p><a class="btn" href="TU-ENLACE">Comprar por 3 €</a></div>
-<div class="card"><h2>Planificador de comidas</h2><p>Menú semanal y lista de la compra.</p><a class="btn" href="TU-ENLACE">Comprar por 3 €</a></div>
-<div class="card"><h2>Agenda semanal</h2><p>Tareas, citas y prioridades de cada día.</p><a class="btn" href="TU-ENLACE">Comprar por 2 €</a></div>
-<div class="card"><h2>Plantilla de currículum</h2><p>Un CV limpio y fácil de rellenar.</p><a class="btn" href="TU-ENLACE">Comprar por 4 €</a></div>
-<div class="card"><h2>Calendario de contenido</h2><p>Planifica tus publicaciones del mes.</p><a class="btn" href="TU-ENLACE">Comprar por 4 €</a></div>
-<div class="card"><h2>Registro de gastos de viaje</h2><p>Controla lo que gastas en cada viaje.</p><a class="btn" href="TU-ENLACE">Comprar por 3 €</a></div>
-<div class="card"><h2>Pack completo</h2><p>Las ocho plantillas juntas, más barato.</p><a class="btn" href="TU-ENLACE">Comprar por 12 €</a></div>
-</main>
+<main id=m></main>
 <footer>© 2026 Plantillas para organizarte</footer>
+<script>
+const p=[
+['Presupuesto mensual','Controla ingresos, gastos y ahorro.',3],
+['Planificador de estudio','Asignaturas, exámenes y repasos por semanas.',3],
+['Registro de hábitos','Marca tus hábitos durante 30 días.',3],
+['Planificador de comidas','Menú semanal y lista de la compra.',3],
+['Agenda semanal','Tareas, citas y prioridades de cada día.',2],
+['Plantilla de currículum','Un CV limpio y fácil de rellenar.',4],
+['Calendario de contenido','Planifica tus publicaciones del mes.',4],
+['Gastos de viaje','Controla lo que gastas en cada viaje.',3],
+['Lista de tareas diaria','Tus tareas de hoy con prioridades.',2],
+['Planificador de bodas','Presupuesto, invitados y proveedores.',5],
+['Planificador de fiestas','Invitados, menú y compras.',3],
+['Seguimiento de deudas','Apunta lo que debes y lo que has pagado.',3],
+['Objetivos de ahorro','Marca cuánto llevas para cada meta.',3],
+['Rutina de ejercicio','Tu semana de entrenamiento.',3],
+['Registro de entrenamientos','Series, pesos y progreso.',3],
+['Diario de gratitud','Tres cosas buenas cada día.',2],
+['Planificador de mudanza','Cajas, tareas y gastos.',4],
+['Inventario del hogar','Lista de tus cosas y dónde están.',3],
+['Limpieza semanal','Tareas de la casa por días.',2],
+['Control de suscripciones','Qué pagas cada mes y cuándo se renueva.',2],
+['Registro de lectura','Libros leídos, notas y valoración.',2],
+['Planificador de proyectos','Pasos, fechas y responsables.',4],
+['Horario de clases','Tu semana de clases de un vistazo.',2],
+['Seguimiento de notas','Calcula tu media por asignatura.',2],
+['Cuaderno de recetas','Guarda tus recetas favoritas.',3],
+['Planificador de jardín','Siembra, riego y cosecha.',3],
+['Control del sueño','Horas dormidas y cómo te sientes.',2],
+['Planificador de vacaciones','Itinerario, reservas y presupuesto.',4],
+['Lista de equipaje','No olvides nada al viajar.',2],
+['Control de mascotas','Veterinario, comida y cuidados.',3],
+['Facturas para autónomos','Modelo de factura listo para usar.',4],
+['Control de clientes','Contactos, pedidos y seguimiento.',4],
+['Plan de negocio sencillo','Idea, público, costes y objetivos.',5],
+['Planificador de redes sociales','Ideas y horarios de publicación.',4],
+['Agenda de contactos','Nombres, teléfonos y notas.',2],
+['Planificador anual','Todo el año en una página.',4],
+['Registro de ánimo','Anota cómo te sientes cada día.',2],
+['Reto de ahorro 52 semanas','Ahorra un poco más cada semana.',3],
+['Pack completo','Las 38 plantillas juntas, mucho más barato.',25]
+];
+const m=document.getElementById('m');
+p.forEach(x=>{m.innerHTML+='<div class=card><h2>'+x[0]+'</h2><p>'+x[1]+'</p><a class=btn href=TU-ENLACE>Comprar por '+x[2]+' €</a></div>'});
+</script>
 </body>
 </html>
